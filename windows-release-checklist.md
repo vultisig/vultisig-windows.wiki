@@ -22,10 +22,10 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Import the Vault backup created before.
 - [ ] Import an already existing vault, make sure the vault can't be imported 
 ### Reshare
-_// Exclude until reshare flow updated_
-_- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault_
-_- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2_
-_//_
+// Exclude until reshare flow updated_
+- [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault
+- [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
+//
 
 ## Create secure vault
 - [ ] Create a 2-2 secure vault
@@ -77,12 +77,12 @@ _//_
 - [ ] Send some SPL tokens, make sure fee is correct, and transaction signed and broadcasted
 ***
 
-## Swap
-- [ ] Swap some RUNE to DOGE/LTC, make sure fee is correct, transaction signed and broadcasted
-- [ ] Swap some token to RUNE, make sure fee is correct, transaction is signed and broadcasted
-- [ ] Swap some ERC20 to RUNE, make sure quote is correct, transaction is signed and broadcasted
-- [ ] Swap between ERC20(USDC <-> USDT), make sure quote is correct, and transaction signed and broadcasted
-- [ ] Swap some CACAO to RUNE, make sure fee is correct, transaction is signed and broadcasted
-- [ ] Swap between EVM L2 token to other EVM L2 token , make sure fee is correct, transaction is signed and broadcasted. (Li.Fi verification)
-- [ ] Swap between ETH to other ETH token, make sure fee is correct, transaction is signed and broadcasted. (1inch verification)
-***
+_## Swap_
+_- [ ] Swap some RUNE to DOGE/LTC, make sure fee is correct, transaction signed and broadcasted_
+_- [ ] Swap some token to RUNE, make sure fee is correct, transaction is signed and broadcasted_
+_- [ ] Swap some ERC20 to RUNE, make sure quote is correct, transaction is signed and broadcasted_
+_- [ ] Swap between ERC20(USDC <-> USDT), make sure quote is correct, and transaction signed and broadcasted_
+_- [ ] Swap some CACAO to RUNE, make sure fee is correct, transaction is signed and broadcasted_
+_- [ ] Swap between EVM L2 token to other EVM L2 token , make sure fee is correct, transaction is signed and broadcasted. (Li.Fi verification)_
+_- [ ] Swap between ETH to other ETH token, make sure fee is correct, transaction is signed and broadcasted. (1inch verification)_
+_***_
