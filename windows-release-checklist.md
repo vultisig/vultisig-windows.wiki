@@ -22,10 +22,8 @@ Please run through this checklist every time when we are releasing new build.
 - [ ] Import the Vault backup created before.
 - [ ] Import an already existing vault, make sure the vault can't be imported 
 ### Reshare
-// Exclude until reshare flow updated_
 - [ ] Click Reshare, make sure you can grow 2/2 vault into a 2/3 vault
 - [ ] Click Reshare, make sure you can shrink 2/3 vault into 2/2
-//
 
 ## Create secure vault
 - [ ] Create a 2-2 secure vault
